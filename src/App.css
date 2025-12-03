@@ -1,0 +1,85 @@
+body {
+  margin: 0;
+  padding: 30px;
+  background-color: #0B2434;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden; /* Prevent scrollbars */
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box; /* Include padding in height calculation */
+
+}
+.description{max-width: 600px;}
+
+div#root {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+main {
+  background-color: #f5f5f5;
+  height: calc(100vh - 60px); /* Subtract top and bottom padding */
+  width: 100%;
+  border-radius: 3px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.die {
+  background-color: white;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Shadow instead of border */
+  width: 60px;
+  height: 60px;
+  font-size: 24px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: none; /* Remove border */
+}
+
+/* Container to hold the 10 buttons in 2 rows of 5 */
+.button-container {
+  display: grid;
+  grid-template-columns: repeat(5, 60px);
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 30px; /* Space between dice and roll button */
+}
+
+/* Roll dice button */
+.roll-dice {
+  width: 150px;
+  height: 50px;
+  background: linear-gradient(135deg, #B19CD9, #C8A2C8); /* Light purple to lilac gradient */
+  border: none;
+  border-radius: 5px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  color: white;
+  font-family: sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.roll-dice:hover {
+  background: linear-gradient(135deg, #A085C4, #B88DB8);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+  transform: translateY(-1px);
+}
+
+.roll-dice:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
